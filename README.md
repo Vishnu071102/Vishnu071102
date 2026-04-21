@@ -1,4 +1,4 @@
-# Hi, I'm Vishnu R 👋
+# Hi, I'm Vishnu R 
 
 **Senior Vision Application Engineer** · Chennai, India
 
